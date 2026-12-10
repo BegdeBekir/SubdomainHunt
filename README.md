@@ -4,6 +4,10 @@
 
 **Every name of a domain an attacker can find: eight public sources, the zone itself when its name servers allow it, a built-in wordlist and permutations of what was found — wildcard answers filtered out.**
 
+![SubdomainHunt — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 External tests start with the attack surface, and the attack surface starts with names. SubdomainHunt collects them
 from every free source and confirms each one in DNS:
 

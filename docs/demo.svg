@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1161" height="672" viewBox="0 0 1161 672" role="img" aria-label="subdomainhunt — web lab">
+<rect width="1161" height="672" rx="10" fill="#0d1117"/>
+<rect width="1161" height="30" rx="10" fill="#161b22"/><rect y="20" width="1161" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="580" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">subdomainhunt — web lab</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">subdomainhunt lab.test --no-passive --resolver 100.78.0.53 -o subs.json</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">SUBDOMAIN          ADDRESSES     CNAME                          DNS             WEB                                                SOURCES</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">-----------------  ------------  -----------------------------  --------------  -------------------------------------------------  -----------</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">lab.test           100.78.0.10                                  resolves                                                           axfr</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">admin.lab.test     100.78.0.12                                  resolves        http://admin.lab.test                              axfr, brute</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">api.lab.test       100.78.0.11                                  resolves                                                           axfr, brute</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">app2.lab.test                    lab-api-v2.azurewebsites.net   dangling CNAME                                                     axfr</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">assets.lab.test    100.78.0.80   lab-assets.s3.amazonaws.com    resolves        https://assets.lab.test, http://assets.lab.test    axfr, brute</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">cdn.lab.test       100.78.0.80   d111111abcdef8.cloudfront.net  resolves        https://cdn.lab.test, http://cdn.lab.test          axfr, brute</tspan></text>
+<text x="20" y="233"><tspan fill="#c9d1d9">dev.lab.test       100.78.0.12                                  resolves        http://dev.lab.test                                axfr, brute</tspan></text>
+<text x="20" y="251"><tspan fill="#c9d1d9">docs.lab.test      100.78.0.80   labdocs.github.io              resolves        https://docs.lab.test, http://docs.lab.test        axfr, brute</tspan></text>
+<text x="20" y="269"><tspan fill="#c9d1d9">dvwa.lab.test      100.78.0.12                                  resolves        http://dvwa.lab.test                               axfr</tspan></text>
+<text x="20" y="287"><tspan fill="#c9d1d9">intranet.lab.test  192.168.10.5                                 resolves                                                           axfr, brute</tspan></text>
+<text x="20" y="305"><tspan fill="#c9d1d9">jenkins.lab.test   100.78.0.80                                  resolves        https://jenkins.lab.test, http://jenkins.lab.test  axfr, brute</tspan></text>
+<text x="20" y="323"><tspan fill="#c9d1d9">juice.lab.test     100.78.0.10                                  resolves                                                           axfr</tspan></text>
+<text x="20" y="341"><tspan fill="#c9d1d9">leaky.lab.test     100.78.0.80                                  resolves        https://leaky.lab.test, http://leaky.lab.test      axfr</tspan></text>
+<text x="20" y="359"><tspan fill="#c9d1d9">legacy.lab.test                                                 noerror                                                            axfr</tspan></text>
+<text x="20" y="377"><tspan fill="#c9d1d9">mail.lab.test      100.78.0.80                                  resolves        https://mail.lab.test, http://mail.lab.test        axfr, brute</tspan></text>
+<text x="20" y="395"><tspan fill="#c9d1d9">ns1.lab.test       100.78.0.53                                  resolves                                                           axfr, brute</tspan></text>
+<text x="20" y="413"><tspan fill="#c9d1d9">old.lab.test                     gone-app.herokuapp.com         dangling CNAME                                                     axfr</tspan></text>
+<text x="20" y="431"><tspan fill="#c9d1d9">shop.lab.test      100.78.0.80   lab-shop.myshopify.com         resolves        https://shop.lab.test, http://shop.lab.test        axfr, brute</tspan></text>
+<text x="20" y="449"><tspan fill="#c9d1d9">staging.lab.test   100.78.0.12   dvwa.lab.test                  resolves        http://staging.lab.test                            axfr, brute</tspan></text>
+<text x="20" y="467"><tspan fill="#c9d1d9">vpn.lab.test       10.20.0.1                                    resolves                                                           axfr, brute</tspan></text>
+<text x="20" y="485"><tspan fill="#c9d1d9">www.lab.test       100.78.0.10                                  resolves                                                           axfr, brute</tspan></text>
+<text x="20" y="521"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET         FINDING</tspan></text>
+<text x="20" y="539"><tspan fill="#484f58">--------  -------------  ---------------------------------------------------------------</tspan></text>
+<text x="20" y="557"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      lab.test:53    Zone transfer (AXFR) of lab.test allowed by ns1.lab.test</tspan></text>
+<text x="20" y="575"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    lab.test       2 CNAME record(s) of lab.test point to names that do not exist</tspan></text>
+<text x="20" y="593"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       lab.test       2 public name(s) of lab.test resolve to internal addresses</tspan></text>
+<text x="20" y="611"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       lab.test       4 development / admin / infrastructure name(s) resolve publicly</tspan></text>
+<text x="20" y="629"><tspan fill="#8b949e" font-weight="bold">INFO</tspan><tspan fill="#c9d1d9">      lab.test       21 subdomain(s) of lab.test (18 resolve)</tspan></text>
+<text x="20" y="647"><tspan fill="#8b949e" font-weight="bold">INFO</tspan><tspan fill="#c9d1d9">      wild.lab.test  Wildcard DNS on *.wild.lab.test</tspan></text>
+</g>
+</svg>
